@@ -91,8 +91,7 @@ and the program will tell you how to calculate those numbers to get the aimming 
         numbers = input("")
 
         numbers_list = list(numbers.split())
-        aim = numbers_list[-1]
-        numbers_list.pop()  # Remove the last number which is the aim
+        aim = numbers_list.pop()  # Remove the last number which is the aim
 
         found = False
         results = all_combinations_in_different_operators_and_order(numbers_list, aim)
